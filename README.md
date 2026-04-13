@@ -8,6 +8,6 @@ Features:
 4) Display of Winner
 
 Built With
-HTML: Structure of the game board.
-CSS: Styling, layout , and buttons.
-JavaScript: Game logic, win patterns.
+1) HTML: Structure of the game board.
+2) CSS: Styling, layout , and buttons.
+3) JavaScript: Game logic, win patterns.
