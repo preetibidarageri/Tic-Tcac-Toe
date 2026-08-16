@@ -80,19 +80,82 @@ body {
 }
 
 
-/* Mobile screens */
+/* Mobile */
 @media (max-width: 600px) {
 
     .container {
-        min-height: 65vh;
-        padding: 15px;
+        min-height: auto;
+        padding: 20px 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
     }
 
     .game {
-        height: 90vmin;
-        width: 90vmin;
+        width: 78vmin;
+        height: 78vmin;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
         gap: 2vmin;
     }
+
+    .box {
+        width: 24vmin;
+        height: 24vmin;
+        border-radius: 0.7rem;
+        font-size: 10vmin;
+    }
+
+    #reset-btn,
+    #new-btn {
+        padding: 0.7rem 1rem;
+        font-size: 1rem;
+        margin-top: 20px;
+    }
+
+    #msg {
+        font-size: 7vmin;
+        padding: 10px;
+    }
+
+    .msg-container {
+        height: auto;
+        min-height: 30vmin;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+/* Very small phones */
+@media (max-width: 350px) {
+
+    .container {
+        padding: 15px 5px;
+    }
+
+    .game {
+        width: 84vmin;
+        height: 84vmin;
+        gap: 1.5vmin;
+    }
+
+    .box {
+        width: 26vmin;
+        height: 26vmin;
+        font-size: 10vmin;
+    }
+
+    #reset-btn,
+    #new-btn {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.9rem;
+        margin-top: 15px;
+    }
+}
 
     .box {
         height: 27vmin;
